@@ -1,7 +1,7 @@
 # PCA-EXP-4-MATRIX-ADDITION-WITH-UNIFIED-MEMORY AY 26-27
 
-<h3>ENTER YOUR NAME: Mohamed Afzal N</h3>
-<h3>ENTER YOUR REGISTER NO:212225220065</h3>
+<h3>ENTER YOUR NAME: Nivash P</h3>
+<h3>ENTER YOUR REGISTER NO:212225230203</h3>
 
 <h1> <align=center> MATRIX ADDITION WITH UNIFIED MEMORY </h3>
   Refer to the program sumMatrixGPUManaged.cu. Would removing the memsets below affect performance? If you can, check performance with nvprof or nvvp.</h3>
